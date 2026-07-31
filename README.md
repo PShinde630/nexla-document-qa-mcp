@@ -167,8 +167,6 @@ CHUNK_SIZE_TOKENS=450
 CHUNK_OVERLAP_TOKENS=60
 ```
 
-Never commit `.env`. It is excluded by `.gitignore`.
-
 ## Build the Index
 
 Place the PDFs in `data/`, then run:
